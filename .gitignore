@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+app/user/
+app/vendor/vision/
+app/vendor/cvAutoTrack/*.dll
+app/vendor/cvAutoTrack/*.lib
+app/vendor/cvAutoTrack/*Cache*
+*.exe
+*.zip
+*.log
+TeyvatTrail-user/
+TeyvatTrail.runtime/
+build/
+dist/
+.env
+.env.*
